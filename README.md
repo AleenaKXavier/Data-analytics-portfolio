@@ -49,7 +49,7 @@ Two standalone data analysis mini-projects using Python (pandas), SQL (SQLite) a
 ### Limitations
 - Only 10 posts, 9 of them Reels, so formats cannot be compared.
 - Posts have different ages, so older posts had more time to collect views.
-- One collaboration Reel was excluded because its insights were not available.
+- One additional collaboration Reel was excluded because its insights were not available.
 - This data does not show why some Reels did better.
 
 ---
